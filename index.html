@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dalkak - Block Puzzle</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#F4F6F2;--card:#FFFFFF;--ink:#1F2B3A;--muted:#5A6873;--line:#D8DED6;--accent:#2F5D8C}
+@media (prefers-color-scheme:dark){:root{--bg:#121A26;--card:#1B2535;--ink:#E9EEF2;--muted:#9AA8B4;--line:#2C3A50;--accent:#8FBCE8}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.top{display:flex;align-items:center;gap:.9rem;margin-bottom:2rem}
+header.top img{width:56px;height:56px;border-radius:14px}
+header.top b{font-size:1.15rem}
+header.top a{margin-left:auto;font-size:.95rem}
+a{color:var(--accent)}
+h1{font-size:1.9rem;line-height:1.25;margin:0 0 .4rem}
+h2{font-size:1.2rem;line-height:1.35;margin:2.4rem 0 .6rem}
+p,ul{margin:.6rem 0}
+ul{padding-left:1.25rem}
+li{margin:.25rem 0}
+.date{color:var(--muted);margin:0 0 1.4rem}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;margin:1.4rem 0}
+.sum ul{margin:0}
+table{width:100%;border-collapse:collapse;margin:.8rem 0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.96rem}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-top:1px solid var(--line)}
+tr:first-child th,tr:first-child td{border-top:0}
+th{width:32%;font-weight:600}
+hr{border:0;border-top:1px solid var(--line);margin:3.5rem 0}
+mark.todo{background:#FFE08A;color:#3B2F00;padding:.05em .4em;border-radius:.3em;font-weight:600}
+footer{color:var(--muted);font-size:.9rem;margin-top:3rem}
+.hero{display:flex;gap:1.2rem;align-items:center;margin:1rem 0 1.6rem}
+.hero img{width:96px;height:96px;border-radius:22px;flex:none}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.4rem 0}
+.shots img{width:100%;height:auto;border-radius:12px;display:block}
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><img src="icon.png" alt="Dalkak"><div><h1>Dalkak</h1><p style="margin:0;color:var(--muted)">Block Puzzle · 끼워 맞추는 블록 퍼즐</p></div></div>
+<p lang="en">Dalkak is an endless block puzzle on an 8×8 board. Drag blocks onto the board, fill a whole row or column, and it clears. Nine skins unlock only through play, and ads appear in just two places: when you start a new game and when you choose to watch one to keep playing.</p>
+<p lang="ko">Dalkak은 8×8 판에 블록을 끌어다 놓고 한 줄을 채워 지우는 끝없는 블록 퍼즐입니다. 스킨 9가지는 플레이로만 열리고, 광고는 새 게임을 시작할 때와 '광고 보고 이어하기'를 골랐을 때만 나옵니다.</p>
+<div class="shots"><img src="dalkak/01_play.jpg" alt="Game screen with two rows highlighted where the held block will complete them"><img src="dalkak/02_combo.jpg" alt="A line clearing with the words Combo x3"><img src="dalkak/03_all.jpg" alt="An empty board with the words All clear"></div>
+<ul>
+<li><a href="dalkak/privacy/">Privacy Policy · 개인정보처리방침</a></li>
+<li>Contact · 문의: <a href="mailto:munse803@gmail.com">munse803@gmail.com</a></li>
+</ul>
+<footer>© Fviry</footer>
+</main>
+</body>
+</html>
